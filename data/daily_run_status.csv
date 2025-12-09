@@ -1,0 +1,9 @@
+Date,Run_ID,System,Status,Start_Time,End_Time,Duration,Records_Processed,Success_Rate,Error_Message
+2025-12-09,RUN001,UKBA,Completed,06:00:00,06:45:00,45 min,12500,100%,
+2025-12-08,RUN002,UKBA,Completed,06:00:00,06:50:00,50 min,13200,100%,
+2025-12-07,RUN003,UKBA,Failed,06:00:00,06:15:00,15 min,8500,65%,Database connection timeout
+2025-12-06,RUN004,SYSTEM2,Completed,07:00:00,07:30:00,30 min,9800,100%,
+2025-12-05,RUN005,SYSTEM2,Running,07:00:00,,,5500,85%,
+2025-12-04,RUN006,SYSTEM3,Completed,08:00:00,08:20:00,20 min,7200,100%,
+2025-12-03,RUN007,UKBA,Completed,06:00:00,06:55:00,55 min,14100,100%,
+2025-12-02,RUN008,SYSTEM2,Failed,07:00:00,07:10:00,10 min,3200,40%,File not found
